@@ -1,0 +1,14 @@
+{
+  "name": "bagg",
+  "version": "0.1.0",
+  "description": "Wallabag-compatible read-later service",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.6.0",
+    "express": "^4.19.2"
+  }
+}
